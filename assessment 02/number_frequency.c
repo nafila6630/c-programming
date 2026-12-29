@@ -1,9 +1,8 @@
-// Online C compiler (editor)
-// Write and run C online using this editor.
+
 
 #include <stdio.h>
 
-// Funtion to count digit frequency
+// Function to count digit frequency
 void countfreq(int num, int freq[]) {
 
 int digit;
