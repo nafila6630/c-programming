@@ -19,7 +19,7 @@ return gcd(b, a % b);
 }
 }
 
-int main()
+int main()  
 {
 int num1, num2, result;
 
