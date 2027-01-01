@@ -40,4 +40,4 @@ printf("The string is not a palindrome");
 }
 
 return 0;
-}
+} 
